@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="c" width="400" height="300"></canvas>
+<script>
+const c = document.getElementById('c');
+const ctx = c.getContext('2d');
+const colors = [
+  '#FF0000', // red
+  '#00FF00', // green
+  '#0000FF', // blue
+  '#FFFF00', // yellow
+  '#000000', // black
+  '#FFFFFF', // white
+  '#808080', // gray
+  '#FF00FF'  // magenta
+];
+const w = 50;
+for (let i = 0; i < colors.length; i++) {
+  ctx.fillStyle = colors[i];
+  ctx.fillRect((i % 4) * 100, Math.floor(i / 4) * 150, 100, 150);
+}
+</script>
+</body>
+</html>
